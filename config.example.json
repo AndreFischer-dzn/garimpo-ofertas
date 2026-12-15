@@ -1,0 +1,19 @@
+{
+  "_leia": "Padrões da skill. Para mudar algo, crie garimpo/config.json na pasta onde você roda o Claude Code só com as chaves que quer trocar.",
+  "pais": "BR",
+  "moeda": "R$",
+  "preco_low_min": 7,
+  "preco_low_max": 97,
+  "rolagens": 12,
+  "pausa_segundos": 2.5,
+  "min_anuncios_para_listar": 3,
+  "min_pontos_infoproduto": 2,
+  "temperatura": {
+    "quente_min_anuncios": 20,
+    "quente_min_novos_7d": 3,
+    "morna_min_anuncios": 8
+  },
+  "nichos_foco": [],
+  "termos_extras": [],
+  "_fonte_api": "Para --fonte api defina a variável SCRAPECREATORS_API_KEY (nunca grave a chave aqui)."
+}

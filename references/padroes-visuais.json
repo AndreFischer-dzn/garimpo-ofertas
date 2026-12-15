@@ -1,0 +1,25 @@
+{
+  "_como_funciona": "Assinaturas visuais para estudar as miniaturas de --baixar-thumbs. O Claude abre cada imagem e diz BATE / PARCIAL / NÃO. Serve para entender o formato que performa e gravar o SEU criativo nesse formato, nunca para reutilizar a imagem. Acrescente padrões seus em garimpo/padroes-visuais.json.",
+  "padroes": [
+    {
+      "id": "ugc-talking-head",
+      "nome": "UGC · pessoa falando para a câmera (nutra e low ticket)",
+      "nichos": [
+        "todos"
+      ],
+      "assinatura": [
+        "vídeo vertical gravado de celular, pessoa falando direto para a câmera (estilo depoimento/UGC)",
+        "legendas grandes na tela, ritmo de fala rápido",
+        "ambiente caseiro ou 'de autoridade' (cozinha, quarto, consultório, carro)",
+        "gancho de curiosidade/confissão no texto, não propaganda limpa",
+        "às vezes demonstração na mão, print de tela ou b-roll caseiro sobreposto",
+        "serve tanto para nutra (mecanismo/saúde) quanto para low ticket (segue a mesma pegada de UGC)"
+      ],
+      "nao_e": [
+        "foto de produto em fundo branco (e-commerce)",
+        "arte estática só com texto e preço (banner de loja)",
+        "banner de marca grande com logotipo oficial"
+      ]
+    }
+  ]
+}

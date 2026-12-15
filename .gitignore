@@ -1,0 +1,6 @@
+# dados da pessoa e sessões: nunca versionar
+garimpo/
+sessao.json
+*.log
+__pycache__/
+*.pyc
